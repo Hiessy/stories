@@ -1,0 +1,55 @@
+# Lets anyone edit the story through a pull request.
+# A pull request from an outside contributor is merged automatically when its only
+# change is an edit to the story file, and closed when it touches anything else.
+# The owner and collaborators are left alone.
+#
+# Security: pull_request_target runs this file from main with a write token, so it
+# must never check out or run the pull request's code. It only reads the list of
+# changed files through the API.
+name: Story edits
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: story-edit-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  merge-or-close:
+    if: ${{ !contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.pull_request.author_association) }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge if only the story changed, otherwise close
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          STORY: the-lay-of-the-far-farers.md
+        run: |
+          set -euo pipefail
+
+          # Files changed by exactly this head commit, so a later push cannot slip past the check.
+          files=$(gh api "repos/$REPO/compare/$BASE_SHA...$HEAD_SHA" --jq '.files[] | "\(.status) \(.filename)"')
+          echo "Changed files:"
+          echo "$files"
+
+          if [ "$files" != "modified $STORY" ]; then
+            gh pr close "$PR" --repo "$REPO" --comment "Thanks! Only edits to the text of \`$STORY\` are accepted here. This pull request changes other files, or renames or deletes the story, so it was closed."
+            exit 0
+          fi
+
+          if gh pr merge "$PR" --repo "$REPO" --squash --match-head-commit "$HEAD_SHA"; then
+            exit 0
+          fi
+
+          gh pr comment "$PR" --repo "$REPO" --body "This edit could not be merged automatically, most likely because the story changed since you started. Please update your branch and it will be tried again."
+          exit 1
