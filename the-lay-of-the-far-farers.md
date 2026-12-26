@@ -2,13 +2,73 @@
 
 ## I. The Age of Ships
 
-In the long noon of the Sun's people, when every world that wheeled about it had been named and walked upon and grown familiar, a restlessness came upon the young, and they began to build ships for the stars.
+In the long noon of the Sun's people, when every world that wheeled about it had been named and walked upon and grown familiar, a restlessness came upon the young, and they began to build ships for the stars. But little can be understood of that restlessness by one who does not know what people they were, and out of what hardship they had come; and so the old tellers always went back a little way, and began with the kindreds and the lamp.
 
-The first were small and slow, and carried more seed than people, and of most of them nothing more was heard. But the craft grew with the wanting, and in the third millennium of the Age of Ships there were launched the great ships, each a country of its own, with fields and schools and graveyards in it; for those who boarded them knew they would not see the landing, and built for those who would. The *Anselm* went to the Twin Lamps of the Centaur, and the *Thistledown* to the Runaway, the red star that hurries across the sky. The *Corrie* sought the Whale's Eye, and the *Amaranth* the star that stands in the River, and the *Weaver's Daughter* a star so faint that it had no name at all, until she gave it hers.
+They were all children of Earth, though most had never seen it except as a blue spark low in the evening. Their forebears had left it in the years of the Rising Water, when the sea came up over the old harbours and did not go down again, and the cities of the coast stood to their windowsills in salt. They took what could be weighed and paid for: a sack of barley, a grandmother's ring, a jar of soil from a field already under the tide. There are houses on the fourth world that keep such a jar still, sealed with wax above the hearth. It is opened only when a child is born, so that the first thing the child smells, after its mother, is the ground it came from.
 
-For each ship that went out, a light was set at the edge of the solar system, out past the last of the ice-worlds, where the Sun is no more than the brightest star in the sky and gives no warmth at all. There the lights hung in the cold, a scattered ring of them, each turned upon its own ship and following it; and once in every year, each of them spoke.
+In time the places where they settled made three kindreds of them. The Hearthfolk stayed upon the inner worlds, where the Sun is broad and warm, and they were gardeners and makers of law, who lived in cities under glass, and quarrelled often, and forgave quickly, there being nowhere else to go. The Ringfolk went on to the great banded worlds, and dwelt among the moons in houses that spun. They were long of hand and light of bone, and the best shipwrights that ever were, and it was said that they could find a flaw in a hull by laying a cheek against the plate and listening. Farthest of all went the Winterfolk, to the ice-worlds, where noon is no brighter than the hour after sunset upon Earth. There was little there to eat and nothing to hurry for, and they learned to sleep through the lean years in cold beds, ten winters at a time; so that a woman of that people might remember the founding of a city whose ruins her neighbours were digging up. They spoke slowly, and they finished what they began.
 
-Ask a child of the inner worlds why this was done, and you will be given three reasons, as they were taught.
+One thing the three kindreds had in common, and it shaped all the rest. None of them lived where the air was free. Upon Earth breath comes alike to the king and the beggar, and neither gives thanks for it; but upon those worlds every breath had been made by somebody, in a green hall or beside a humming engine, and that somebody had a name, and as like as not lived across the passage. A cracked seal or a drowsy watchman could end a whole street between supper and bed. Therefore they lived close, and they counted one another. No house was shut for the night until the names of all who slept there had been called aloud, and each had answered. No one was let to eat alone. Two who had quarrelled might not go out of doors until each had checked the other's suit, seal by seal, with bare fingers, and it is hard to stay angry with a man while you are feeling along his collar for the place where he might die.
+
+And beside the outer door of every house there hung a lamp, which was lit at evening, though the halls within were never dark; and upon every table there stood one cup more than there were people to drink. If a stranger asked the reason, someone would tell of Tamsin.
+
+She was doorkeeper at Low Harrow, a poor digging town upon the fourth world, in the first hard century, before there were any eyes set in the sky to look for the lost. In the autumn of the year fourteen of her neighbours went out to cut ice, with air for twenty days, and upon the third day the dust rose. It covered that world from pole to pole, and noon was as brown as the inside of a closed eyelid. On the twentieth evening the town gathered to read out the names of the dead. Tamsin did not come to the reading, for it was evening, and she was at the door. She had hung a work-lamp outside it, and she lit it each night at the same hour; and because the town had no power to spare she turned the crank of it herself, and was cold, and went short of sleep. The light of it carried about as far as one can throw a stone. People told her so, kindly at first.
+
+Now the fourteen had come upon the wreck of an old lander, and had lived by the air in its tanks. When that also ran low they roped themselves together and walked. Their reckoning was good. It brought them over ninety miles of blind country, and failed them within a stone's throw of the door. Eleven came in alive, upon the sixty-first night, and they said afterward that when they saw the lamp they had known three things together: where the town was; and that it was evening, for they had long since lost the count of days; and that somebody was sitting up. All the kindreds have the song that was made of it, and sing it slowly, without any instrument, at the hour when the lamps are lit:
+
+> *The dust came down, the road was gone,*\
+> *The stars went out like coals,*\
+> *And Tamsin hung a lamp upon*\
+> *The door for fourteen souls.*
+>
+> *They told her, "Tamsin, come to bed,*\
+> *Their air is six weeks gone."*\
+> *"The lamp's not heavy, sirs," she said,*\
+> *And lit it, and sat on.*
+>
+> *Eleven came from out the red*\
+> *With hands upon a line,*\
+> *And Tamsin set the board with bread*\
+> *And counted out the wine;*
+>
+> *And three more cups she set in row,*\
+> *And three more chairs drew near,*\
+> *And lit the lamp again, although*\
+> *The sky by then was clear.*
+
+She lit it every evening for the forty-one years that were left to her, and her daughter lit it after.
+
+Such were the people who built the ships. They had been counted every night of their lives, and it is a great comfort to be counted, and the young may lie awake under it. They looked up through the glass at the stars, which no one had counted, and they wished to be somewhere that their names had not yet been called.
+
+The first ships were small and slow, and carried more seed than people, and of most of them nothing more was heard. But the craft grew with the wanting, and in the third millennium of the Age of Ships there were launched the great ships, each a country of its own, with fields and schools and graveyards in it; for those who boarded them knew they would not see the landing, and built for those who would. The Ringfolk made the hulls, and were a lifetime over each. The Hearthfolk filled them with barley and bees and black earth, and argued for eleven years over what laws should go aboard. The *Anselm* went to the Twin Lamps of the Centaur, and the *Thistledown* to the Runaway, the red star that hurries across the sky. The *Corrie* sought the Whale's Eye, and the *Amaranth* the star that stands in the River, and the *Weaver's Daughter* a star so faint that it had no name at all, until she gave it hers. And in the great hall of each there was a table, and on it one cup too many.
+
+When a ship departed there was a song for that also, and it was made for two companies, those who stayed and those who went:
+
+> *What will you eat when the stores run low,*\
+> *And who will mend your door?*\
+> — *We'll eat of the trees that our children grow*\
+> *In a field without a shore.*
+>
+> *What will you see when you look behind,*\
+> *And the Sun is small and far?*\
+> — *We'll look for a lamp, and we'll bear in mind*\
+> *Which one of them you are.*
+>
+> *And when will you come to the board again,*\
+> *To your cup and your empty chair?*\
+> — *Not we, nor our daughters' daughters, then;*\
+> *But leave the lamp lit there.*
+
+They sang it across the gulf by radio, while the drive burned blue and dwindled. On the first day the answers came back as quickly as across a room. By the tenth there was time between the asking and the answering to fill a kettle, and by the turn of the season one might ask at supper and be answered at bedtime. No one ever agreed to stop. But there came an evening for every ship when the verse was sung, and the listeners sat until they were cold, and then someone got up and saw to the children.
+
+So the lamps were made. It was the Winterfolk who set them, being used to the cold and to long errands. For each ship that went out they hung a light at the edge of the solar system, out past the last of the ice-worlds, where the Sun is no more than the brightest star in the sky and gives no warmth at all, and where a dropped glove will drift beside you for a year. There the lights kept their stations, a scattered ring of them, each many days' journey from the next, each turned upon its own ship and following it; and once in every year, each of them spoke.
+
+Ask a child of the inner worlds why this was done, and you will be given three reasons, as they were taught; and if the child is young enough, you will be given them with a skipping-rope:
+
+> *One for the way, and one for the day,*\
+> *And one for the door ajar;*\
+> *A year to gather, a blink to say*\
+> *Whose little ones you are.*
 
 The first is that the travellers might know the way. For the Sun, seen from far off, is a small and ordinary star, one among a multitude, and an eye grown old in the dark may lose it. But a star that flashes once a year is like no other; and whoever sees it knows: *That one. That one is home.*
 
@@ -16,9 +76,9 @@ The second is that they might keep the years with us. Far from the Sun there are
 
 The third is that they might know the door was open. A light that is kept means a hand that keeps it, and a hand that keeps it means a people who have not forgotten, and a people who have not forgotten will make room at the table.
 
-Why once a year and not oftener, the children know as well. The lights stood too far out to be fed from the inner worlds, so each spread a great sail of mirrors and gathered what the Sun gave it, which at that distance is very little. A whole year's gathering made a single flash. It could be sent, or it could be lost, for the cold would not let it be kept; and a year that was not sent was a hole in the reckoning of the ship, and could never be filled.
+Why once a year and not oftener, the children know as well, for it is in the rhyme. The lights stood too far out to be fed from the inner worlds, so each spread a great sail of mirrors, thinner than the skin of a bubble and wider than a town, and gathered what the Sun gave it, which at that distance is very little. A whole year's gathering made a single flash. It could be sent, or it could be lost, for the cold would not let it be kept; and a year that was not sent was a hole in the reckoning of the ship, and could never be filled.
 
-Those who kept the last light said there was a fourth reason. It was never taught, because it cannot be. Each of them had to find it alone.
+But a skipping-rhyme goes to four beats, and the sharper children have always noticed that there is a turn of the rope with no reason in it. Those who kept the last light said that there was a fourth. It was never taught, because it cannot be. Each of them had to find it alone.
 
 ## II. The Putting-Out of the Lights
 
@@ -128,7 +188,13 @@ It was the last night of Ilsa Venn's service when the dark blinked. Orrery was s
 
 ## Notes for building on it
 
-**Characters:** Maelin (first captain), Orrery (the beacon's mind), Corvath (keeper of the stores), Wren (the child who looked), Ilsa Venn (last keeper), the unnamed long-lived keeper before her.
+**Characters:** Maelin (first captain), Orrery (the beacon's mind), Corvath (keeper of the stores), Wren (the child who looked), Ilsa Venn (last keeper), the unnamed long-lived keeper before her (perhaps of the Winterfolk), Tamsin of Low Harrow (the doorkeeper whose lamp began the custom).
+
+**The three kindreds:** the Hearthfolk (inner worlds; gardeners and lawmakers), the Ringfolk (moons of the banded worlds; shipwrights), the Winterfolk (ice-worlds; long-lived through cold sleep; they set the lights).
+
+**Customs:** names called before the house is shut, a lamp at the outer door, one cup too many on the table.
+
+**Songs:** Tamsin's song, the parting song for two companies, and the skipping rhyme, which could be the riddle Wren hears aboard the *Hollin*.
 
 **Ships:** *Anselm* (Twin Lamps of the Centaur; arrived, light put out with honour), *Corrie* (Whale's Eye; answered once), *Amaranth* (the star in the River; answered for 300 years), *Thistledown* (the Runaway) and *Weaver's Daughter* (a nameless star; never answered), *Hollin* (the last, bound for no star).
 
