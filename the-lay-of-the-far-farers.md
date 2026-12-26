@@ -2,7 +2,7 @@
 
 ## I. The Age of Ships
 
-In the long noon of the Sun's people, when every world that wheeled about it had been named and walked upon and grown familiar, a restlessness came upon the young, and they began to build ships for the stars. But little can be understood of that restlessness by one who does not know what people they were, and out of what hardship they had come; and so the old tellers always went back a little way, and began with the kindreds and the lamp.
+In the Elder Days of the Sun-people, when the last of the worlds had been given its name, and there was no moon so small or so cold that someone had not lit a hearth upon it, a restlessness came upon the young, and they began to build ships for the stars. Yet no one can understand that restlessness who does not know what people they were, and out of what hardship they had come; and so the old tellers always went back a little way, and began with the kindreds and the lamp.
 
 They were all children of Earth, though most had never seen it except as a blue spark low in the evening. Their forebears had left it in the years of the Rising Water, when the sea came up over the old harbours and did not go down again, and the cities of the coast stood to their windowsills in salt. They took what could be weighed and paid for: a sack of barley, a grandmother's ring, a jar of soil from a field already under the tide. There are houses on the fourth world that keep such a jar still, sealed with wax above the hearth. It is opened only when a child is born, so that the first thing the child smells, after its mother, is the ground it came from.
 
